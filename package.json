@@ -1,0 +1,49 @@
+{
+  "name": "dsh-amoled-material-you",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AMOLED Material You 3 theme for the DeepSeek Harness Web UI with Google Sans Flex, Roboto Flex, Roboto Mono, and Material Symbols Rounded icons.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/d3ffen/dsh-amoled-material-you.git"
+  },
+  "homepage": "https://github.com/d3ffen/dsh-amoled-material-you#readme",
+  "bugs": {
+    "url": "https://github.com/d3ffen/dsh-amoled-material-you/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSES",
+    "assets"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}

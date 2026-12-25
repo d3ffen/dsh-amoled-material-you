@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="amoled-my3-icon-gradient" x1="7" y1="10" x2="29" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9A7BD6"/>
+      <stop offset="0.55" stop-color="#8B6FC7"/>
+      <stop offset="1" stop-color="#C77D9B"/>
+    </linearGradient>
+  </defs>
+  <path d="M8.2 27V12.8c0-1.7 2-2.5 3.1-1.1L18 20.2l6.7-8.5c1.1-1.4 3.1-.6 3.1 1.1V27" stroke="url(#amoled-my3-icon-gradient)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 3.2c.42 2.92 1.78 4.28 4.7 4.7-2.92.42-4.28 1.78-4.7 4.7-.42-2.92-1.78-4.28-4.7-4.7 2.92-.42 4.28-1.78 4.7-4.7Z" fill="#B36A86"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AMOLED Material You 3",
+    "description": "Turns the DSH Web UI into an AMOLED Material You 3 theme: true-black surfaces, lavender Material 3 color, Google Sans Flex and Roboto Flex typography, Roboto Mono code, and Material Symbols Rounded replacements for every DSH product icon. The theme activates itself and stays active while the plugin is enabled. Settings → Appearance is overridden while enabled; disable the plugin to return to the built-in themes. Other active theme plugins that override design tokens must be disabled."
+  }
+}
